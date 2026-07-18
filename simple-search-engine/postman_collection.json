@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "Search Engine API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Index Document",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"id\": \"D1\",\n  \"content\": \"The quick brown fox jumps over the lazy dog\"\n}" },
+        "url": { "raw": "http://localhost:8080/api/index/document", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "index", "document"] }
+      }
+    },
+    {
+      "name": "Search Query",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/api/search?query=brown fox", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "search"], "query": [{"key": "query", "value": "brown fox"}] }
+      }
+    }
+  ]
+}

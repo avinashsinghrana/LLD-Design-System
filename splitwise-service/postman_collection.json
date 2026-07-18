@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "Splitwise API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Add Expense",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"paidBy\": \"U1\",\n  \"amount\": 300,\n  \"splitType\": \"EQUAL\",\n  \"participants\": [\"U1\", \"U2\", \"U3\"]\n}" },
+        "url": { "raw": "http://localhost:8080/api/expenses", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "expenses"] }
+      }
+    },
+    {
+      "name": "Get User Balances",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/api/users/U1/balances", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "users", "U1", "balances"] }
+      }
+    }
+  ]
+}

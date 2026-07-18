@@ -1,0 +1,34 @@
+{
+  "info": {
+    "name": "Vending Machine API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Insert Money",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"amount\": 5.0\n}" },
+        "url": { "raw": "http://localhost:8080/api/vending/insertMoney", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "vending", "insertMoney"] }
+      }
+    },
+    {
+      "name": "Select Item",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"itemCode\": \"A1\"\n}" },
+        "url": { "raw": "http://localhost:8080/api/vending/selectItem", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "vending", "selectItem"] }
+      }
+    },
+    {
+      "name": "Dispense Item",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/api/vending/dispense", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "vending", "dispense"] }
+      }
+    }
+  ]
+}

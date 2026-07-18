@@ -1,0 +1,35 @@
+{
+  "info": {
+    "name": "Stack Overflow API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Post Question",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"userId\": \"U1\",\n  \"title\": \"How to center a div?\",\n  \"body\": \"I am trying to center a div using CSS...\",\n  \"tags\": [\"css\", \"html\"]\n}" },
+        "url": { "raw": "http://localhost:8080/api/questions", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "questions"] }
+      }
+    },
+    {
+      "name": "Post Answer",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"userId\": \"U2\",\n  \"questionId\": \"Q1\",\n  \"body\": \"You can use flexbox: display: flex; justify-content: center;\"\n}" },
+        "url": { "raw": "http://localhost:8080/api/answers", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "answers"] }
+      }
+    },
+    {
+      "name": "Vote on Question",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"userId\": \"U3\",\n  \"votableId\": \"Q1\",\n  \"type\": \"UPVOTE\"\n}" },
+        "url": { "raw": "http://localhost:8080/api/votes/question", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "votes", "question"] }
+      }
+    }
+  ]
+}

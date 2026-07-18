@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: movie-ticket-booking-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/booking-system
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+    baseline-on-migrate: true

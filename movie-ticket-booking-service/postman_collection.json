@@ -1,0 +1,250 @@
+{
+  "info": {
+    "_postman_id": "a9a3b6d2-334d-44a3-8820-22c608f65a12",
+    "name": "Movie Ticket Booking API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Movies",
+      "item": [
+        {
+          "name": "Add Movie",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": \"M1\",\n    \"title\": \"Inception\",\n    \"genre\": \"Sci-Fi\",\n    \"language\": \"English\",\n    \"durationInMins\": 148\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/movies",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "movies"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Movie",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/movies/M1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "movies",
+                "M1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cinemas",
+      "item": [
+        {
+          "name": "Add Cinema",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": \"C1\",\n    \"name\": \"PVR Cinemas\",\n    \"location\": \"Downtown\",\n    \"cinemaHalls\": [\n        {\n            \"id\": \"CH1\",\n            \"name\": \"Screen 1\",\n            \"seats\": [\n                {\"id\": \"S1\", \"rowNo\": 1, \"seatNo\": 1, \"seatType\": \"NORMAL\"},\n                {\"id\": \"S2\", \"rowNo\": 1, \"seatNo\": 2, \"seatType\": \"PREMIUM\"}\n            ]\n        }\n    ]\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/cinemas",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "cinemas"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Cinema",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/cinemas/C1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "cinemas",
+                "C1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Shows",
+      "item": [
+        {
+          "name": "Add Show",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"show\": {\n        \"id\": \"SH1\",\n        \"movie\": {\"id\": \"M1\"},\n        \"cinemaHall\": {\"id\": \"CH1\"},\n        \"startTime\": \"2026-07-20T18:00:00\",\n        \"endTime\": \"2026-07-20T21:00:00\"\n    },\n    \"showSeats\": [\n        {\n            \"id\": \"SS1\",\n            \"seat\": {\"id\": \"S1\"},\n            \"show\": {\"id\": \"SH1\"},\n            \"status\": \"AVAILABLE\",\n            \"price\": 150.0\n        },\n        {\n            \"id\": \"SS2\",\n            \"seat\": {\"id\": \"S2\"},\n            \"show\": {\"id\": \"SH1\"},\n            \"status\": \"AVAILABLE\",\n            \"price\": 250.0\n        }\n    ]\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/shows",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "shows"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Show Seats",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/shows/SH1/seats",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "shows",
+                "SH1",
+                "seats"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Shows for Movie",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/shows/movie/M1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "shows",
+                "movie",
+                "M1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bookings",
+      "item": [
+        {
+          "name": "Create Booking",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"user\": {\n        \"id\": \"U1\",\n        \"name\": \"John Doe\",\n        \"email\": \"john@example.com\",\n        \"phone\": \"1234567890\"\n    },\n    \"show\": {\n        \"id\": \"SH1\"\n    },\n    \"seatIds\": [\n        \"SS1\"\n    ]\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/bookings",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "bookings"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Confirm Booking",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/bookings/B1/confirm?userId=U1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "bookings",
+                "B1",
+                "confirm"
+              ],
+              "query": [
+                {
+                  "key": "userId",
+                  "value": "U1"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

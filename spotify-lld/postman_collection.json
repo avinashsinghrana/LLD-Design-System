@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "Spotify LLD API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Play Song",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"userId\": \"U1\",\n  \"songId\": \"S1\"\n}" },
+        "url": { "raw": "http://localhost:8080/api/player/play", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "player", "play"] }
+      }
+    },
+    {
+      "name": "Follow Playlist",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/api/playlists/P1/follow?userId=U1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "playlists", "P1", "follow"], "query": [{"key": "userId", "value": "U1"}] }
+      }
+    }
+  ]
+}

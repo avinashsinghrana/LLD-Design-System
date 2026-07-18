@@ -1,0 +1,16 @@
+{
+  "info": {
+    "name": "Rate Limiter API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Access Resource",
+      "request": {
+        "method": "GET",
+        "header": [ {"key": "X-User-Id", "value": "U1"} ],
+        "url": { "raw": "http://localhost:8080/api/resource", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "resource"] }
+      }
+    }
+  ]
+}

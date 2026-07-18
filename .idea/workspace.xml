@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="272accd8-fe8e-4cc5-82e8-0dc455936e39" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/BloomFilterApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/BloomFilterApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/controller/UsernameController.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/controller/UsernameController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/BitArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/BitArray.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/BloomFilter$Builder.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/BloomFilter$Builder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/BloomFilter.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/BloomFilter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/BloomFilterConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/BloomFilterConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/DJB2HashStrategy.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/DJB2HashStrategy.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/FNVHashStrategy.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/FNVHashStrategy.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/HashStrategy.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/HashStrategy.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/MurmurHashStrategy.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/core/MurmurHashStrategy.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/service/UsernameService.class" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/classes/com/example/bloomfilter/service/UsernameService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloom-filter-service/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/bloom-filter-service/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.177856906624177E-309" />
+      <entry key="S5" value="4.1582017957221515E-124" />
+      <entry key="S10" value="3.6645004814383476E-62" />
+      <entry key="S30" value="1.038813860239783E-20" />
+      <entry key="S60" value="2.66151657979063E-10" />
+      <entry key="M2" value="4.4465846200683054E-5" />
+      <entry key="M5" value="0.0624128270558185" />
+      <entry key="M10" value="0.7051613280847921" />
+      <entry key="M15" value="1.5915949076900235" />
+      <entry key="M30" value="3.720202120911468" />
+      <entry key="H1" value="6.0334657806077745" />
+      <entry key="H2" value="7.98079439871447" />
+      <entry key="H4" value="9.313543233802777" />
+      <entry key="D1" value="10.689391273676765" />
+      <entry key="W1" value="10.954827563810527" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0000000002496412" />
+      <entry key="M2" value="1.0000444545596825" />
+      <entry key="M5" value="1.0631673026499795" />
+      <entry key="M10" value="1.7107304625282245" />
+      <entry key="M15" value="2.592749910261972" />
+      <entry key="M30" value="4.569515803137119" />
+      <entry key="H1" value="6.3437641817749615" />
+      <entry key="H2" value="7.538348208266585" />
+      <entry key="H4" value="8.232340572592715" />
+      <entry key="D1" value="8.866618942255126" />
+      <entry key="W1" value="8.980807979938167" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.004334255750265019" />
+      <entry key="MS500" value="0.33680839421642256" />
+      <entry key="S2" value="0.7618083467591177" />
+      <entry key="S5" value="0.8968881596620148" />
+      <entry key="S10" value="0.9470417940418547" />
+      <entry key="S30" value="0.982026140601687" />
+      <entry key="S60" value="0.990972321312273" />
+      <entry key="M2" value="0.9955641235943413" />
+      <entry key="M5" value="1.1233642094587233" />
+      <entry key="M10" value="2.4127208141556595" />
+      <entry key="M15" value="4.18035946038084" />
+      <entry key="M30" value="8.285628142211761" />
+      <entry key="H1" value="12.374242928574239" />
+      <entry key="H2" value="15.517331385674263" />
+      <entry key="H4" value="17.544885770724637" />
+      <entry key="D1" value="19.55582977962205" />
+      <entry key="W1" value="19.935609404283742" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3GeiLJ6KCXhDC1WZ3medgsJgrHA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Maven.bloomfilter [install].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.MovieBookingApplication.executor": "Run",
+    "Spring Boot.PaymentGatewayApplication.executor": "Debug",
+    "Spring Boot.RateLimiterApplication.executor": "Debug",
+    "Spring Boot.SearchAutocompleteApplication.executor": "Run",
+    "Spring Boot.SearchEngineApplication.executor": "Debug",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/avinashrana/Desktop/System Design Project/system-design-lld",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
+    ]
+  }
+}]]></component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn install" />
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.SearchEngineApplication">
+    <configuration name="BloomFilterApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="bloomfilter" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.bloomfilter.BloomFilterApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BrokerageApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="stock-brokerage-system" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.brokerage.BrokerageApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LiftApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="liftsystem" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.liftsystem.LiftApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LruCacheApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="lrucache" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.lrucache.LruCacheApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MovieBookingApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="movie-ticket-booking-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.system.design.MovieBookingApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.system.design.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PaymentGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="payment-gateway-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.paymentgateway.PaymentGatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RateLimiterApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="rate-limiter" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.ratelimiter.RateLimiterApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SearchAutocompleteApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="search-autocomplete-system" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.lld.autocomplete.SearchAutocompleteApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SearchEngineApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="simple-search-engine" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.lld.searchengine.SearchEngineApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SplitwiseApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="splitwise-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.splitwise.SplitwiseApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpotifyApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="spotify-lld" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.spotify.lld.SpotifyApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StackOverflowApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="stack-overflow" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.lld.stackoverflow.StackOverflowApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.MovieBookingApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.26222.65" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.26222.65" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="272accd8-fe8e-4cc5-82e8-0dc455936e39" name="Changes" comment="" />
+      <created>1784338377971</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1784338377971</updated>
+      <workItem from="1784338379002" duration="6094000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/payment-gateway-service/src/main/java/com/example/paymentgateway/service/PaymentService.java</url>
+          <line>32</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/payment-gateway-service/src/main/java/com/example/paymentgateway/strategy/UpiPaymentStrategy.java</url>
+          <line>18</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

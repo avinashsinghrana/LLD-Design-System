@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/lru-cache-service/pom.xml" />
+        <option value="$PROJECT_DIR$/lift-system-service/pom.xml" />
+        <option value="$PROJECT_DIR$/bloom-filter-service/pom.xml" />
+        <option value="$PROJECT_DIR$/movie-ticket-booking-service/pom.xml" />
+        <option value="$PROJECT_DIR$/payment-gateway-service/pom.xml" />
+        <option value="$PROJECT_DIR$/rate-limiter-service/pom.xml" />
+        <option value="$PROJECT_DIR$/search-autocomplete-system/pom.xml" />
+        <option value="$PROJECT_DIR$/vending-machine-service/pom.xml" />
+        <option value="$PROJECT_DIR$/spotify-lld/pom.xml" />
+        <option value="$PROJECT_DIR$/splitwise-service/pom.xml" />
+        <option value="$PROJECT_DIR$/simple-search-engine/pom.xml" />
+        <option value="$PROJECT_DIR$/stack-overflow-lld/pom.xml" />
+        <option value="$PROJECT_DIR$/stock-brokerage-system/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" project-jdk-name="temurin-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

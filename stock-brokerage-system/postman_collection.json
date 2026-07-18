@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "Stock Brokerage API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Place Order",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"userId\": \"U1\",\n  \"stockSymbol\": \"AAPL\",\n  \"type\": \"LIMIT\",\n  \"side\": \"BUY\",\n  \"quantity\": 10,\n  \"price\": 150.0\n}" },
+        "url": { "raw": "http://localhost:8080/api/orders", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "orders"] }
+      }
+    },
+    {
+      "name": "View Portfolio",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/api/portfolios/U1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "portfolios", "U1"] }
+      }
+    }
+  ]
+}

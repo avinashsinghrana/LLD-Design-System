@@ -1,0 +1,40 @@
+{
+  "info": {
+    "name": "Payment Gateway API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Process Payment",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"amount\": 1500.50,\n  \"paymentMethod\": \"CREDIT_CARD\",\n  \"details\": { \"cardNumber\": \"1234-5678\", \"cvv\": \"123\" }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/payments/process",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "payments", "process"]
+        }
+      }
+    },
+    {
+      "name": "Get Transaction Status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/payments/status/T123",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "payments", "status", "T123"]
+        }
+      }
+    }
+  ]
+}

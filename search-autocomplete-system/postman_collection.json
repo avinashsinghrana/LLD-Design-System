@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "Search Autocomplete API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Add Query",
+      "request": {
+        "method": "POST",
+        "header": [ {"key": "Content-Type", "value": "application/json"} ],
+        "body": { "mode": "raw", "raw": "{\n  \"query\": \"apple macbook pro\"\n}" },
+        "url": { "raw": "http://localhost:8080/api/autocomplete/add", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "autocomplete", "add"] }
+      }
+    },
+    {
+      "name": "Get Suggestions",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/api/autocomplete/suggest?prefix=app", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "autocomplete", "suggest"], "query": [{"key": "prefix", "value": "app"}] }
+      }
+    }
+  ]
+}
