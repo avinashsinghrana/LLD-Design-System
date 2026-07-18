@@ -1,0 +1,9 @@
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/core/LFUCache.java
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/LruCacheApplication.java
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/service/CacheService.java
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/core/LRUCache.java
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/controller/CacheController.java
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/core/TTLCache.java
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/core/Node.java
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/core/LRUCacheNew.java
+/Users/avinashrana/Desktop/System Design Project/keycloak-app/lru-cache-service/src/main/java/com/example/lrucache/core/DoublyLinkedList.java

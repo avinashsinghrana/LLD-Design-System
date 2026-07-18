@@ -1,0 +1,8 @@
+curl -X POST "http://localhost:8080/api/lifts/request?floor=5&direction=DOWN"
+curl -X POST "http://localhost:8080/api/lifts/request?floor=10&direction=UP"
+curl -X POST "http://localhost:8080/api/lifts/request?floor=5&direction=UP"
+curl -X POST "http://localhost:8080/api/lifts/request?floor=6&direction=UP"
+curl -X POST "http://localhost:8080/api/lifts/request?floor=2&direction=DOWN"
+
+
+curl -X POST "http://localhost:8080/api/lifts/Lift-1/press?destinationFloor=1
